@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jennifer Martinez color portfolio</title>
+<meta name="claude:search" content="A personal portfolio website showing AI marketing work: a vibe-coded LinkedIn content app, a fine-tuned small language model, n8n automations, a second brain, AI ad images and videos, and strategy reports. Visitors scroll through project sections with screenshots, embedded videos and links. Editorial design in deep oxblood, lipstick red and blush with italic serif headings and tilted photo collages, like a magazine-style portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--alt:light-dark(#f5f5f3,#161616);--ink:light-dark(#111111,#ececec);--soft:light-dark(#5e5e5e,#a6a6a6);--navy:#0b0b0b;--az:light-dark(#111111,#ececec);--gr:light-dark(#111111,#ececec);--line:light-dark(#e3e3e0,#2b2b2b);--card:light-dark(#ffffff,#141414)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;margin:0 0 .4em;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5vw,56px);color:var(--ink)}h3{font-size:30px}
+a{color:var(--ink);text-underline-offset:3px}img,video{max-width:100%;display:block}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lede{font-size:19px;color:var(--soft);max-width:62ch;margin:0 0 32px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.chips li{font-size:13px;padding:3px 12px;border-radius:99px;background:transparent;color:var(--soft);border:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:0;font-weight:500;letter-spacing:.02em;text-decoration:none;margin-bottom:8px}
+.links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:14px}.links a{font-weight:500}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#0b0b0b;color:#fff;border-bottom:1px solid #222}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:24px;margin-right:auto}
+nav .scroll{display:flex;gap:18px}nav a{color:#bdbdbd;text-decoration:none;font-size:15px;padding:8px 0;white-space:nowrap}nav a:hover{color:#fff}
+</style>
+<nav aria-label="Sections"><div class="wrap"><b class="me"><img src="me.jpg" alt="Jennifer G. Martinez" width="44" height="44">Jennifer G. Martinez</b><div class="scroll"><a href="#creative">Creative</a><a href="#builds">Builds</a><a href="#strategy">Strategy</a><a href="#toolkit">Toolkit</a><a href="#approach">Approach</a></div></div></nav>
+
+<style>
+.me{display:flex;align-items:center;gap:10px}.me img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:1.5px solid rgba(255,255,255,.8)}
+.byline{display:flex;align-items:center;gap:14px;margin-bottom:28px}.byline img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid #fff;flex:none}
+.byline small{margin:0!important}.byline small b{color:#fff;font-size:17px;font-weight:600}
+.hero{background:#0b0b0b;color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(46px,6.6vw,78px);color:#fff;font-weight:500}
+.hero p{font-size:19px;color:#cfcfcf;max-width:34ch;margin:0 0 14px}
+.hero small{display:block;color:#8f8f8f;font-size:15px;margin-bottom:28px}
+.hero .go{background:#fff;color:#0b0b0b;margin-right:10px}.hero .go2{border:1px solid #6b6b6b;color:#fff}
+.stage{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:end}
+.stage img,.stage video{position:absolute;border-radius:2px;box-shadow:0 30px 60px rgba(0,0,0,.55);object-fit:cover}
+.stage .a{left:0;top:8%;width:64%;aspect-ratio:1400/782}
+.stage .b{right:0;top:0;width:44%;aspect-ratio:1032/1280}
+.stage .c{left:22%;bottom:0;width:36%;aspect-ratio:828/1100}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stage{justify-self:center}}
+</style>
+<header class="hero band"><div class="wrap">
+  <div>
+    <h1>Creative work and the systems behind it, made with AI.</h1>
+    <p>Ad imagery, video, apps and automations I designed and built for go-to-market work.</p>
+    <div class="byline"><img src="me.jpg" alt="Photo of Jennifer G. Martinez" width="96" height="96"><small><b>Jennifer G. Martinez</b><br>Marketing and go-to-market · BYU Marriott MBA, Class of 2027</small></div>
+    <a class="btn go" href="#creative">See the work</a><a class="btn go2" href="#toolkit">My AI toolkit</a>
+  </div>
+  <div class="stage" aria-label="Samples of my AI work">
+    <img class="a" src="minimal.jpg" alt="Minimalist AI ad for Maybelline Super Stay Matte Ink: Coffee at 7 a.m. Still perfect at 11 p.m.">
+    <video class="b" src="2_vertical_ad.mp4" poster="2_vertical_ad.jpg" autoplay muted loop playsinline aria-label="AI-generated vertical skincare ad"></video>
+    <img class="c" src="poster.jpg" alt="SUPERSTAY campaign poster made with AI">
+  </div>
+</div></header>
+
+<style>
+#creative{background:var(--alt)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.feat{margin:16px 0 0;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;background:var(--card);border:1px solid var(--line);border-radius:2px;overflow:hidden}.feat figcaption{padding:20px 24px;font-size:16px}.feat b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:30px;margin-bottom:6px}
+@media(max-width:700px){.feat{grid-template-columns:minmax(0,1fr)}}
+.gal figure{margin:0;background:var(--card);border-radius:2px;overflow:hidden;border:1px solid var(--line)}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.gal figcaption,.vids figcaption{padding:12px 14px;font-size:15px}
+.gal figcaption b,.vids figcaption b{display:block;font-size:16px}
+.vids{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:16px;margin-top:16px}
+.vids figure{margin:0;background:var(--card);border-radius:2px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.vids video{width:100%;background:#000;flex:1;object-fit:contain;max-height:460px}
+.note{background:transparent;border-left:1px solid var(--ink);padding:6px 20px;border-radius:0;margin:28px 0 0;max-width:820px}
+@media(max-width:700px){.gal{grid-template-columns:minmax(0,1fr)}}@media(max-width:900px){.vids{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="creative" class="band"><div class="wrap">
+  <h2>Creative: ads and video made with AI</h2>
+  <p class="lede">Product shots, a lifestyle scene, a campaign poster and a minimalist ad for Maybelline, then three short video ads for an Estée Lauder skincare set. The concepts are mine; AI did the execution.</p>
+  <p class="disc" style="margin:-20px 0 28px">These are unofficial concept ads, not affiliated with or endorsed by Maybelline or Estée Lauder.</p>
+  <div class="gal">
+    <figure><img src="studio.jpg" alt="AI studio mockup of Maybelline Super Stay Matte Ink lipstick" loading="lazy"><figcaption><b>Studio mockup</b>A phone photo turned into a clean product shot.</figcaption></figure>
+    <figure><img src="blended.jpg" alt="AI blended scene of me with the lipstick on a city street" loading="lazy"><figcaption><b>Blended scene</b>Me and the product in a city lifestyle shot.</figcaption></figure>
+    <figure><img src="poster.jpg" alt="SUPERSTAY campaign poster made with AI" loading="lazy"><figcaption><b>Campaign poster</b>A movie-poster take on “stays all day.”</figcaption></figure>
+  </div>
+  <figure class="feat"><img src="minimal.jpg" alt="Minimalist ad: Coffee at 7 a.m. Still perfect at 11 p.m." loading="lazy"><figcaption><b>Minimalist ad</b>A drained coffee cup with a clean rim shows “long-lasting” in one second. The idea came first; AI executed it.</figcaption></figure>
+  <div class="vids">
+    <figure><video src="1_wide_EsteeLauder.mp4" poster="1_wide_EsteeLauder.jpg" controls playsinline preload="none"></video><figcaption><b>Wide video, about 19 seconds</b>Shorter AI clips extended into one continuous spot.</figcaption></figure>
+    <figure><video src="2_vertical_ad.mp4" poster="2_vertical_ad.jpg" controls playsinline preload="none"></video><figcaption><b>Vertical social ad</b>A person using the product, sized for Reels and TikTok.</figcaption></figure>
+    <figure><video src="3_faceless.mp4" poster="3_faceless.jpg" controls playsinline preload="none"></video><figcaption><b>Faceless product video</b>Made in Higgsfield.</figcaption></figure>
+  </div>
+  <p class="note"><b>What I learned:</b> reference images keep a real product accurate, and the more specific the vision (camera, light, motion), the better the result. AI still struggles with small text, so every output gets a human check.</p>
+</div></section>
+
+<style>
+.proof{border-bottom:1px solid var(--line);border-top:1px solid var(--line)}
+.proof .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.proof b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(34px,4.4vw,50px);color:var(--ink);line-height:1.1}
+.proof span{color:var(--soft);font-size:15px}
+@media(max-width:640px){.proof .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="proof band" style="padding-block:32px"><div class="wrap">
+  <div><b>45% → 86%</b><span>accuracy after I fine-tuned a small AI model on my laptop</span></div>
+  <div><b>7 tools, 1 day</b><span>chained to take my business idea from validation to a live website</span></div>
+  <div><b>143 files</b><span>organized into a second brain that answers with citations</span></div>
+</div></section>
+
+<style>
+.build{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:40px;border-top:1px solid var(--line)}
+.build:first-of-type{border-top:0}
+.build:nth-of-type(even) figure{order:2}
+.build figure{margin:0}.build figure img{border-radius:2px;border:1px solid var(--line);width:100%}
+.build figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.build dl{margin:14px 0 0;display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:8px 14px}
+.build dt{font-weight:600;color:var(--ink);font-size:13px;letter-spacing:.04em;padding-top:3px}.build dd{margin:0}
+@media(max-width:820px){.build{grid-template-columns:minmax(0,1fr)}.build:nth-of-type(even) figure{order:0}.build dl{grid-template-columns:minmax(0,1fr)}.build dt{margin-top:6px}}
+</style>
+<section id="builds" class="band"><div class="wrap">
+  <h2>Things I built that work</h2>
+  <p class="lede">Each one started with a real problem: a quiet LinkedIn page, a pile of repetitive messages, follow-ups that fall through the cracks, class notes I couldn't find.</p>
+  <div id="buildList"></div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}.grid .card{grid-column:span 2}.grid .card:nth-child(n+4){grid-column:span 3}
+.card{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:22px;display:flex;flex-direction:column}
+.card img{border-radius:2px;margin:-6px -6px 16px;width:calc(100% + 12px);aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--line)}
+.card h3{font-size:28px}.card p{margin:0 0 8px}
+.card .chips{margin-top:auto;padding-top:12px}
+.cl{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:28px;padding:24px;border:1px solid var(--line);background:var(--card);border-radius:2px}
+.cl figure{margin:0}.cl img{width:100%;max-height:640px;object-fit:contain;border-radius:2px}.cl p{margin:0 0 12px;max-width:60ch}
+@media(max-width:760px){.cl{grid-template-columns:minmax(0,1fr)}}
+.vthumb{display:block;position:relative;overflow:hidden;margin:-6px -6px 16px;aspect-ratio:16/10;border-radius:3px}
+.card .vthumb img{margin:0;width:100%;height:100%;aspect-ratio:auto;border:0;object-fit:cover;object-position:50% 38%;animation:kb 16s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.16) translate(-3%,-2%)}}
+.vthumb span{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.72);color:#fff;padding:6px 14px;border-radius:99px;font-size:14px;font-weight:500}
+@media (prefers-reduced-motion:reduce){.card .vthumb img{animation:none}}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .card,.grid .card:nth-child(n+4){grid-column:auto}.grid .card:last-child{grid-column:1/-1}}@media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="strategy" class="band"><div class="wrap">
+  <h2>Strategy, research and launch</h2>
+  <p class="lede">Using AI across the marketing framework: research the market, pick a target, launch a product, and keep the person in charge of the judgment calls.</p>
+  <article class="cl">
+    <figure><img src="elc.jpg" alt="Infographic: Beauty Reimagined, the 2026 Estée Lauder strategic landscape, with performance, pressures and three strategic recommendations" loading="lazy"></figure>
+    <div>
+      <h3>Competitive landscape: Estée Lauder</h3>
+      <p>I mapped Estée Lauder’s strategy across customers, company, competitors and channels. For customers, I used AnswerThePublic to pull the real questions people search, like “Is Estée Lauder worth it?”, and Exploding Topics to spot rising trends such as AI skin analysis. For the company, competitors and channels, I used ChatGPT web research grounded in Estée Lauder’s investor relations, competitor strategy sources and McKinsey’s State of Beauty report.</p>
+      <p>Then I had Claude critique the strategy through three personas I chose: Barbie, Miranda Priestly from <i>The Devil Wears Prada</i>, and Cruella de Vil. Each one became a recommendation in the final Gemini Notebook report and infographic: personalize with AI skin diagnostics, protect prestige by rationing distribution, and acquire challenger brands while leaning into fragrance.</p>
+<div class="links"><a href="https://notebook.google.com/notebook/bd6f61d2-ed69-4cb6-bd73-6ea4c88ceab5/artifact/08d7b96d-4fe4-4969-b4df-4de4b7f96738" target="_blank" rel="noopener">Read the full report ↗</a></div>
+      <ul class="chips"><li>AnswerThePublic</li><li>Exploding Topics</li><li>ChatGPT web research</li><li>Claude</li><li>Gemini Notebook</li></ul>
+    </div>
+  </article>
+  <div class="grid" id="cards"></div>
+</div></section>
+
+<style>
+#toolkit{background:#0b0b0b;color:#fff}
+#toolkit h2{color:#fff}#toolkit .lede{color:#bdbdbd}
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
+.kit h3{font-size:26px;color:#fff;margin-bottom:4px}
+.kit p{margin:0;color:#a8a8a8;font-size:15px}
+.kit .chips li{background:transparent;border-color:#3a3a3a;color:#e6e6e6}
+@media(max-width:900px){.kit{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.kit{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="toolkit" class="band"><div class="wrap">
+  <h2>My AI toolkit, sorted by job</h2>
+  <p class="lede">Tools change every month (OpenAI shut down Sora this year). I learn what job each kind of tool does, so I can tell where a new one fits. These are the ones I've used.</p>
+  <div class="kit" id="kit"></div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps div{border-top:1px solid var(--ink);padding-top:16px}
+.steps b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:26px;line-height:1.15;margin-bottom:6px}
+.steps p{margin:0;color:var(--soft);font-size:16px}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="approach" class="band"><div class="wrap">
+  <h2>How I work with AI</h2>
+  <p class="lede">Five rules I took from building all of this.</p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+footer{background:#0b0b0b;color:#a8a8a8;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.disc{font-size:13px;color:var(--soft);font-style:italic;max-width:80ch}footer .disc{flex-basis:100%;color:inherit;opacity:.8;margin:12px 0 0}
+footer b{color:#fff;font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:26px}
+</style>
+<footer class="band" style="padding-block:32px"><div class="wrap">
+  <div><b>Jennifer G. Martinez</b><br>Marketing and go-to-market · BYU Marriott MBA, Class of 2027</div>
+  <div>AI portfolio · 2026</div>
+  <p class="disc">Brand work on this page is unofficial concept work I made for learning purposes. It is not affiliated with, sponsored by or endorsed by Maybelline, L’Oréal, Estée Lauder or any brand shown. All trademarks belong to their respective owners.</p>
+</div></footer>
+
+<style>
+:root{--ox:#4a0c19;--red:#c8102e;--blush:light-dark(#f8e4e7,#24121a);--pale:light-dark(#fcf3f4,#1b1015);--bg:light-dark(#ffffff,#140c10);--ink:light-dark(#1d1216,#f6eef0);--soft:light-dark(#6a5960,#c2b2b8);--line:light-dark(#ecdde1,#35232b);--card:light-dark(#ffffff,#1e1318)}
+body{font-family:"DM Sans","Helvetica Neue",Arial,sans-serif}
+h1,h2,h3,nav b,footer b,.proof b,.feat b,.steps b{font-family:Fraunces,Georgia,serif!important;font-weight:600;letter-spacing:-.015em}
+h2{font-size:clamp(40px,5.6vw,66px);font-style:italic;font-weight:500}
+a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px}
+nav{background:var(--ox);border:0}nav a{color:#f1c9d1}
+.hero{background:var(--ox)}
+.hero h1{font-style:italic;font-weight:500}
+.hero p{color:#f6dde2}.hero small{color:#d9a3ae}
+.hero .go{background:var(--red);color:#fff;border-radius:99px}.hero .go2{border:1px solid #e9b5bf;color:#fff;border-radius:99px}
+.stage img,.stage video{border:6px solid #f8e4e7;border-radius:3px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.stage .a{transform:rotate(-4deg)}.stage .b{transform:rotate(3deg)}.stage .c{transform:rotate(-2deg)}
+#creative{background:var(--blush)}
+.gal figure,.vids figure{border:0;border-radius:4px;box-shadow:0 12px 30px rgba(74,12,25,.12)}
+.gal figcaption b,.vids figcaption b{color:var(--red)}
+.feat{background:var(--ox);color:#f6dde2;border:0;border-radius:4px}.feat b{color:#fff;font-style:italic}
+.note{border-left:3px solid var(--red);background:transparent;padding:6px 20px}
+.proof{background:var(--red);border:0}.proof b{color:#fff;font-style:italic}.proof span{color:#ffdbe1}
+.build dt{color:var(--red);font-size:14px;letter-spacing:0}
+.build figure img{border:0;border-radius:3px;box-shadow:16px 16px 0 var(--blush)}
+.build:nth-of-type(even) figure img{box-shadow:-16px 16px 0 var(--blush)}
+.chips li{background:var(--blush);border:0;color:var(--ox);font-weight:500}
+#strategy{background:var(--pale)}
+.card,.cl{border:0;border-radius:4px;box-shadow:0 12px 30px rgba(74,12,25,.08)}
+.card img,.cl img{border-radius:3px;border:0}
+.card h3,.cl h3{color:var(--ox)}
+:root[data-theme=dark] .card h3,:root[data-theme=dark] .cl h3{color:#f1c9d1}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card h3,:root:not([data-theme=light]) .cl h3{color:#f1c9d1}:root:not([data-theme=light]) .chips li{color:#f1c9d1}}
+:root[data-theme=dark] .chips li{color:#f1c9d1}
+#toolkit{background:var(--ox)}#toolkit .lede{color:#f1c9d1}.kit p{color:#dcb3bb}
+.kit h3{color:#fff;font-style:italic}.kit .chips li{background:rgba(248,228,231,.12);color:#f8e4e7}
+.steps div{border-top:2px solid var(--red);padding-top:16px}.steps b{font-style:italic}
+footer{background:#2b0710}
+</style>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const chips=a=>'<ul class="chips">'+a.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>';
+const links=a=>a&&a.length?'<div class="links">'+a.map(([t,u])=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+' ↗</a>').join('')+'</div>':'';
+
+const builds=[
+ {t:'CSG Brief: an on-brand LinkedIn post generator',img:'csg.jpg',cap:'Pick a topic, post type, content pillar and campaign; it drafts a post in the brand voice with a LinkedIn preview.',
+  prob:'Cougar Strategy Group, the BYU student consulting group where I lead marketing, had an inactive LinkedIn page and a team of different writers.',
+  did:'I vibe-coded a web app: describe what you want, let AI write the code, test and steer. It applies CSG’s brand guide to any topic and drafts a post anyone on the team can edit and preview.',
+  val:'Consistent, on-brand content in minutes instead of a blank page. The same idea works for sales emails or customer updates.',
+  tools:['AI coding tool','GitHub','Vercel','LLM API']},
+ {t:'A small AI model I trained to sort customer messages',img:'slm.jpg',cap:'Accuracy by category, before and after fine-tuning (my results file).',
+  prob:'Sorting thousands of short messages into categories is repetitive, and sending all of it to a big paid AI is costly and not always private.',
+  did:'I fine-tuned a tiny open-weight model (Qwen3-0.6B) on 1,554 labeled banking messages using a free cloud GPU, then tested it on 388 messages it had never seen. Accuracy went from 45.1% to 85.8%. It runs on my MacBook Air. Three of the ten categories got worse, which taught me to always check results by category.',
+  val:'Route inbound leads, tag customer feedback by theme, or flag churn risk from account notes, with no per-use cost and data that stays in-house.',
+  tools:['Unsloth','Google Colab','LM Studio','Excel']},
+ {t:'An automated, personal follow-up workflow',img:'n8n.jpg',cap:'Trigger → clean the data → check for feedback → AI writes one line → Gmail sends it.',
+  prob:'Follow-ups after a form submission are slow, generic, or forgotten.',
+  did:'I built an n8n workflow: when someone submits a feedback form, it checks whether they wrote anything. If they did, Claude writes one warm sentence about it and Gmail sends a personal reply; if not, they get a standard email. I tested real, blank and vague answers. Later I ran the same workflow on my own laptop with Docker, no subscription needed.',
+  val:'Instant, personal follow-up for leads, onboarding or support, with fixed rules in control and AI only where it adds a human touch.',
+  tools:['n8n','Google Forms + Sheets','Claude API','Gmail','Docker'],
+  links:[['Docker self-hosting write-up','https://docs.google.com/document/d/1KOCPOTpB268MYq4NLwpNPZ0qxQFp0V3SgEn3gTkfwKA/edit?usp=sharing']]},
+ {t:'A second brain that answers with sources',img:'graph.jpg',cap:'Obsidian\u2019s graph view of my vault: each dot is a note, each line a link between notes, with Home and the class indexes at the center.',
+  prob:'My MBA material was scattered across Downloads, screenshots and recordings.',
+  did:'I built an Obsidian vault and connected Claude to it. It moved in 143 class files and 54 photos of notes, built an index for each class, and follows rules I set: never change originals, cite sources, keep student information out. Asked how to evaluate an investment property, it built a cited guide and an Excel model that matched my case answer to the cent.',
+  val:'Faster, trustworthy answers from your own material, for anyone juggling many clients or projects.',
+  tools:['Obsidian','Claude'],
+  links:[['Read the report','https://docs.google.com/document/d/1R9wtl4bOiRkBEliJZsXlRSNnIlo9iPL2yaGnxLu7XHA/edit?usp=sharing']]}
+];
+document.getElementById('buildList').innerHTML=builds.map(b=>'<article class="build"><figure><img src="'+b.img+'" alt="'+esc(b.cap)+'" loading="lazy"><figcaption>'+esc(b.cap)+'</figcaption></figure><div><h3>'+esc(b.t)+'</h3><dl><dt>The problem</dt><dd>'+esc(b.prob)+'</dd><dt>What I built</dt><dd>'+esc(b.did)+'</dd><dt>Business value</dt><dd>'+esc(b.val)+'</dd></dl>'+chips(b.tools)+links(b.links)+'</div></article>').join('');
+
+const cards=[
+ {t:'Tropiseal: segment, target, position',img:'trop.jpg',p:'For a DIY home waterproofing kit, I had an AI create 75 practice customers, grouped them by meaning into five segments, sized the market, and chose “Green Guardians” as the target, with a persona and a positioning of “Proof, not promises.” Synthetic customers are a starting hypothesis; the next step is testing with real reviews.',
+  tools:['ChatGPT / Claude','FounderPal','Gamma'],links:[['View the live report','https://gamma.app/docs/Tropiseal-rjg5jso8t7tk2ne']]},
+ {t:'Odd Jobs Done: idea to website in a day',img:'ojd.jpg',p:'My own Utah odd-jobs business, run through seven AI tools in a row: validation, business plan, pitch deck, app mockup, UI screens and a website. The real insight: the opening is the small jobs bigger contractors turn down. Each handoff needed a human check (the business plan came back with blank financials).',
+  tools:['DimeADozen','Grammarly','Gamma','Claude','Nano Banana','Uizard','Lovable']},
+ {t:'One set of sources, three formats',vimg:'nlm.jpg',vlink:'https://notebook.google.com/notebook/dae8b8df-b65d-4bd7-9445-4810ab86e604/artifact/7efb4078-0501-44c9-ba46-ff5cb1b20046',p:'I built a Sunday lesson in Gemini Notebook from the Church’s site and other sources, then had it create a slide deck, a video overview and an infographic. Lesson learned: describe the audience and tone, or the AI guesses wrong.',
+  tools:['Gemini Notebook'],links:[['Slide deck','https://notebook.google.com/notebook/dae8b8df-b65d-4bd7-9445-4810ab86e604/artifact/86dd6f19-90b5-4576-a356-c279e20886da'],['Video','https://notebook.google.com/notebook/dae8b8df-b65d-4bd7-9445-4810ab86e604/artifact/7efb4078-0501-44c9-ba46-ff5cb1b20046'],['Infographic','https://notebook.google.com/notebook/dae8b8df-b65d-4bd7-9445-4810ab86e604/artifact/a7a352c3-b730-4066-ac9d-dfc42ef1da32']]},
+ {t:'Personal AI agents, tested',p:'I gave two AI agents, Instinct and Muse, the same errand: find an affordable financial calculator without buying anything. Instinct gave a clear pick; Muse was blocked by Amazon. I now use Instinct daily across my email, Canvas, Slack and LinkedIn. Big lesson: the web isn’t built for agents yet, so guardrails matter.',
+  tools:['Instinct','Muse']},
+ {t:'Prompting that gets usable answers',p:'I wrote a step-by-step interview prompt that had the AI map my views on AI ethics one question at a time. Then I tested personalization settings against detailed prompts. The context and constraints in a prompt changed the answer far more than the AI’s personality setting.',
+  tools:['ChatGPT','Claude'],links:[['Ethics interview','https://docs.google.com/document/d/1r9uYar-RfiyzhSaITSCtFQk60kYP2FQRUY6CWi0JBC4/edit?usp=sharing'],['Personalization test','https://docs.google.com/document/d/1bdY8Htci1j0bJ0Skl96RRfNyR_XvOFaBbB7eYd_ubQI/edit?usp=sharing']]}
+];
+document.getElementById('cards').innerHTML=cards.map(c=>'<article class="card">'+(c.vimg?'<a class="vthumb" href="'+esc(c.vlink)+'" target="_blank" rel="noopener" aria-label="Watch the video overview"><img src="'+c.vimg+'" alt="Frame from the Gemini Notebook video overview" loading="lazy"><span>▶ Watch the video</span></a>':'')+(c.img?'<img src="'+c.img+'" alt="'+esc(c.t)+'" loading="lazy">':'')+'<h3>'+esc(c.t)+'</h3><p>'+esc(c.p)+'</p>'+links(c.links)+chips(c.tools)+'</article>').join('');
+
+const kit=[
+ ['Thinking and writing','The big assistants, for analysis, drafting and writing prompts for other tools.',['ChatGPT','Claude','Gemini']],
+ ['Research and reporting','Turn sources into reports, decks, videos and infographics.',['Gemini Notebook','Gamma','FounderPal']],
+ ['Product launch','Validate an idea and get something real in front of people fast.',['DimeADozen','Grammarly business plan','Uizard','Lovable']],
+ ['Images and video','Product shots, scenes, ads and short video.',['Nano Banana','Higgsfield']],
+ ['Building apps','Describe it, let AI code it, put it online.',['AI coding tools','GitHub','Vercel']],
+ ['Workflows and agents','Automate repeat work; hand off errands.',['n8n','Claude Skills','Instinct','Muse']],
+ ['Local and private AI','No per-use cost; data stays on my laptop.',['LM Studio','Unsloth','Google Colab','Docker']],
+ ['Knowledge','One searchable home for everything I learn.',['Obsidian','Claude']]
+];
+document.getElementById('kit').innerHTML=kit.map(([h,p,t])=>'<div><h3>'+esc(h)+'</h3><p>'+esc(p)+'</p>'+chips(t)+'</div>').join('');
+
+const steps=[
+ ['AI predicts; it doesn’t know.','So I check its work against sources and keep a person in the loop.'],
+ ['Context beats clever wording.','The details and constraints I give it matter more than any setting.'],
+ ['Right size for the job.','Big models for thinking. Small, private ones for repetitive sorting.'],
+ ['Workflows vs. agents.','Fixed recipes where I need control; agents where the task keeps changing.'],
+ ['Build it once, reuse it.','The value is turning one good result into a system a team can use.']
+];
+document.getElementById('steps').innerHTML=steps.map(([b,p])=>'<div><b>'+esc(b)+'</b><p>'+esc(p)+'</p></div>').join('');
+}
+</script>
+</body>
+</html>
